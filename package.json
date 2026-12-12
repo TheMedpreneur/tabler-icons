@@ -63,7 +63,7 @@
     "dotenv": "^16.4.7",
     "esbuild": "^0.20.2",
     "fs-extra": "^11.2.0",
-    "glob": "10.3.16",
+    "glob": "14.0.6",
     "gray-matter": "^4.0.3",
     "html-minifier": "^4.0.0",
     "jest-serializer-html": "catalog:",
