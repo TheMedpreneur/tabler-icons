@@ -65,7 +65,7 @@
     "fs-extra": "^11.2.0",
     "glob": "10.3.16",
     "gray-matter": "^4.0.3",
-    "html-minifier": "^4.0.0",
+    "html-minifier": "^5.6.4",
     "jest-serializer-html": "catalog:",
     "jsdom": "catalog:",
     "minimist": "1.2.8",
